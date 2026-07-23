@@ -1,4 +1,6 @@
 physics
-chemistry
 maths
 biology
+python
+english
+computer

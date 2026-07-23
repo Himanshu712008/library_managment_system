@@ -28,12 +28,14 @@ class Library:
                 file.write(f"\n{book}")
 
             print(f"Book: {book} added succesfully.")
+            print()
 
         def issue_book(self):
             book_to_issue: str = input("Enter book to issue : ").strip()
 
             if book_to_issue not in self.books:
                 print(f"Book: {book_to_issue} is not available currently")
+                print()
             
             else:
                 self.books.remove(book_to_issue)
@@ -51,6 +53,7 @@ class Library:
                     file.write(f"{book_to_issue}\n")
 
                 print(f"Book: {book_to_issue} issued succesfully!!!")
+                print()
 
         def return_book(self):
 
@@ -58,6 +61,7 @@ class Library:
 
             if book_to_return not in self.issued_books:
                 print(f"Book: {book_to_return} is not issued currently")
+                print()
             
             else:
                 self.issued_books.remove(book_to_return)
@@ -74,9 +78,10 @@ class Library:
                 with open("books.txt", 'a') as file:
                     file.write(f"\n{book_to_return}")
                 print(f"Book: {book_to_return} returned succesfully!!!")
+                print()
 
         def available_books(self):
             print(f"Available books are : ")
             for book in self.books:
-                print(f"{book}")
+                print(f"-{book}")
             print()
